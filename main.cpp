@@ -15,7 +15,7 @@
 */
 #include "Trackball.h"
 static Trackball tb;                    // トラックボールのオブジェクト
-static int btn;                         // 押されているマウスボタン
+static int btn = -1;                    // 押されているマウスボタン
 
 /*
 ** 木の生成文法
